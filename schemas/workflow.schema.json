@@ -1,0 +1,10 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Workflow Catalogue","type":"object","additionalProperties":false,"required":["schema_version","workflows"],
+  "properties":{"schema_version":{"type":"string"},"workflows":{"type":"array","items":{"type":"object","additionalProperties":false,
+    "required":["id","name","trigger","steps","approval_gates","side_effect_level","status"],
+    "properties":{"id":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]*$"},"name":{"type":"string","minLength":1},"trigger":{"type":"string","minLength":1},
+    "steps":{"type":"array","items":{"type":"string"},"minItems":1},"approval_gates":{"type":"array","items":{"type":"string"}},
+    "side_effect_level":{"enum":["read-only","repository-write","external-side-effect","production"]},"status":{"enum":["proposed","blueprint","active","retired"]}}
+  }}}
+}

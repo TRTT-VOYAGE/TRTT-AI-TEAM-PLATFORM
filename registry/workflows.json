@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "workflows": [
+    {
+      "id": "owner-approved-pr-lifecycle",
+      "name": "Owner-approved PR lifecycle",
+      "status": "proposed",
+      "trigger": "explicit-owner-authorized-task",
+      "steps": ["inspect-target", "define-scope", "implement-on-feature-branch", "validate", "open-pull-request", "review"],
+      "approval_gates": ["scope-authorization", "required-github-human-reviews"],
+      "side_effects": ["feature-branch-write", "pull-request-create"],
+      "failure_policy": "stop-and-report-with-evidence",
+      "notes": "Catalogue specification only; not an executable workflow."
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "title":"Repository Catalogue","type":"object","additionalProperties":false,"required":["schema_version","repositories"],
+  "properties":{"schema_version":{"type":"string"},"repositories":{"type":"array","items":{"type":"object","additionalProperties":false,
+    "required":["id","name","url","purpose","tier","status","owner"],
+    "properties":{"id":{"type":"string","pattern":"^[a-z0-9][a-z0-9-]*$"},"name":{"type":"string","minLength":1},"url":{"type":"string","format":"uri"},
+    "purpose":{"type":"string","minLength":1},"tier":{"enum":["platform","product","service","module","archive"]},"status":{"type":"string"},"owner":{"type":"string","minLength":1}}
+  }}}
+}

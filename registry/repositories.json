@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "repositories": [
+    {
+      "id": "ai-team-platform",
+      "full_name": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "purpose": "Governed catalogue and architecture for the TRTT AI agent team platform.",
+      "tier": "platform",
+      "status": "active",
+      "owner": "ABU TAHER"
+    },
+    {
+      "id": "sovereign-ai-os",
+      "full_name": "TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS",
+      "purpose": "Parent sovereign AI operating system project.",
+      "tier": "core",
+      "status": "reference",
+      "owner": "ABU TAHER"
+    },
+    {
+      "id": "the-rules",
+      "full_name": "TRTT-VOYAGE/TheRules",
+      "purpose": "Canonical governance and operating rules.",
+      "tier": "governance",
+      "status": "reference",
+      "owner": "ABU TAHER"
+    }
+  ]
+}

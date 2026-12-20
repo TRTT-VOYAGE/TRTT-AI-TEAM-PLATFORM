@@ -1,2 +1,83 @@
-# TRTT-AI-TEAM-PLATFORM
-An Open AI Agent Team Platform for orchestration, governance, service catalog, workflow automation, and the DR-DK Sovereign AI OS ecosystem.
+# TRTT AI Team Platform
+
+**An open, owner-governed platform blueprint for coordinating AI agents, repositories, services, and workflows across the DR-DK Sovereign AI OS ecosystem.**
+
+Human owner: **ABU TAHER**  
+Platform coordinator identity: **DIAMOND KING ASSISTANT**
+
+## Purpose
+
+This repository defines the control-plane foundation for a modular AI team. It takes inspiration from:
+- **Backstage-style service catalogues** for discovering and owning software components.
+- **n8n-style workflow orchestration** for explicit triggers, steps, approvals, and outcomes.
+- **Agent registries** for describing bounded capabilities and responsibility.
+
+This repository is a specification and starter implementation. It is **not** a deployed agent runtime, hosted workflow engine, or autonomous production system.
+
+## First principles
+
+1. The human Owner retains final authority over scope, access, risk, and release.
+2. Agents are capability descriptions until a separately reviewed runtime exists.
+3. Least privilege: no secret, token, or broad write permission belongs in registry data.
+4. Work is bounded, observable, reproducible, and evidence-backed.
+5. Every workflow declares its trigger, inputs, side effects, approval gates, failure path, and output.
+6. Repository count is not a success metric; each repository must have a distinct owner, purpose, and maintenance plan.
+7. No production deployment, external publication, billing commitment, or account/security change is authorized by this blueprint.
+
+## Platform map
+
+| Area | Responsibility |
+|---|---|
+| Agent Registry | Capability, scope, owner, and lifecycle metadata |
+| Repository Catalogue | Repository purpose, tier, and stewardship |
+| Workflow Catalogue | Trigger-to-outcome specifications and approval gates |
+| Governance | Authority, permissions, risk boundaries |
+| Quality | Schema validation, tests, and evidence records |
+
+## Repository layout
+
+- `registry/`: machine-readable catalogues.
+- `schemas/`: JSON Schema contracts for registry records.
+- `docs/architecture/`: platform and orchestration design.
+- `docs/governance/`: authority and permission rules.
+- `docs/operations/`: evidence and contribution standards.
+- `tests/`: offline validation tests.
+
+## Local validation
+
+Requires Python 3.10+; no third-party packages are needed.
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Validate registry JSON:
+
+```bash
+python -m json.tool registry/agents.json
+python -m json.tool registry/repositories.json
+python -m json.tool registry/workflows.json
+```
+
+## Current status
+
+- Architecture and governance: initial blueprint.
+- Registries: illustrative starter records only; not proof of running agents or integrations.
+- Validation: offline tests are intended to validate structural invariants only.
+- Runtime, deployment, external integrations, and production automation: **NOT IMPLEMENTED**.
+
+## Contribution path
+
+1. Propose one focused change.
+2. Identify affected agent, repository, workflow, and schema records.
+3. Include tests and evidence appropriate to the change.
+4. Open a pull request against `main`.
+5. Preserve required GitHub checks and human review rules.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the governance documents.
+
+---
+
+**TRTT VOYAGE**  
+**RISE FROM ASHES | BUILD THE REAL OS-AI**  
+Truth First. Evidence Always.
