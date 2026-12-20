@@ -5,6 +5,13 @@
 Human owner: **ABU TAHER**  
 Platform coordinator identity: **DIAMOND KING ASSISTANT**
 
+> **Repo Name:** TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM  
+> **Job:** Governed information architecture, registries, and blueprints for the TRTT AI team platform; no production runtime is claimed.  
+> **Connects To:** Discovery references to DR-DK SOVEREIGN AI OS and TheRules; no runtime, API, shared-data, or deployment dependency is verified by this catalogue.  
+> **Input:** Owner-approved goals, repository metadata, topic definitions, and reviewed platform specifications.  
+> **Output:** Version-controlled documentation, schemas, catalogues, and reviewable pull requests.  
+> **Rule:** [TheRules — Owner-Governed GitOps Pipeline](https://github.com/TRTT-VOYAGE/TheRules/blob/main/docs/governance/OWNER-GOVERNED-GITOPS-PIPELINE.md)
+
 ## Purpose
 
 This repository defines the control-plane foundation for a modular AI team. It takes inspiration from:
