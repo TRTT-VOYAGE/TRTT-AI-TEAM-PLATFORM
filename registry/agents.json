@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "status": "starter-catalogue-not-runtime",
+  "agents": [
+    {
+      "id": "diamond-king-coordinator",
+      "name": "DIAMOND KING ASSISTANT",
+      "purpose": "Coordinate authorized planning, documentation, and reviewable work across the platform.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": ["planning", "documentation", "review-coordination"],
+      "permissions": ["read", "propose"],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "notes": "Catalogue entry only; not a deployed autonomous agent."
+    },
+    {
+      "id": "quality-evidence-agent",
+      "name": "Quality and Evidence Agent",
+      "purpose": "Define validation plans and summarize test evidence for review.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": ["schema-validation", "test-planning", "evidence-reporting"],
+      "permissions": ["read", "propose"],
+      "notes": "Synthetic and offline scope until separately reviewed."
+    },
+    {
+      "id": "discovery-catalog-agent",
+      "name": "Discovery Catalogue Agent",
+      "purpose": "Maintain repository and service catalogue metadata with traceable provenance.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": ["catalogue-maintenance", "metadata-audit"],
+      "permissions": ["read", "propose"],
+      "notes": "No crawler or cross-repository write execution is authorized."
+    }
+  ]
+}
