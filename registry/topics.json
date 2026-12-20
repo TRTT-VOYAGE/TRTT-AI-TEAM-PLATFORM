@@ -1,0 +1,421 @@
+{
+  "schema_version": "1.0.0",
+  "status": "planning-catalogue",
+  "owner": "ABU TAHER",
+  "coordinator": "DIAMOND KING ASSISTANT",
+  "policy": "Main-topic count is fixed at 20; expansion happens through subtopics, modules, and versioned records.",
+  "topics": [
+    {
+      "id": "platform-vision",
+      "number": 1,
+      "title": "Platform Vision",
+      "domain": "foundation",
+      "purpose": "Define mission, outcomes, non-goals, success measures, and roadmap.",
+      "subtopics": [
+        "mission-and-principles",
+        "product-goals",
+        "non-goals-and-boundaries",
+        "success-measures",
+        "roadmap-and-release-strategy"
+      ],
+      "phase": 1,
+      "depends_on": [],
+      "status": "planned"
+    },
+    {
+      "id": "system-architecture",
+      "number": 2,
+      "title": "System Architecture",
+      "domain": "foundation",
+      "purpose": "Describe platform layers, components, contracts, data flows, and deployment boundaries.",
+      "subtopics": [
+        "logical-layers",
+        "component-model",
+        "data-flow-contracts",
+        "runtime-boundaries",
+        "architecture-decisions"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "platform-vision"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "team-structure",
+      "number": 3,
+      "title": "Team Structure",
+      "domain": "foundation",
+      "purpose": "Define teams, responsibilities, stewardship, escalation, and ownership boundaries.",
+      "subtopics": [
+        "departments",
+        "team-roles",
+        "responsibility-matrix",
+        "stewardship",
+        "escalation-paths"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "platform-vision"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "ai-agent-registry",
+      "number": 4,
+      "title": "AI Agent Registry",
+      "domain": "agent-platform",
+      "purpose": "Catalogue agent identity, purpose, capabilities, lifecycle, owner, and declared tool boundaries.",
+      "subtopics": [
+        "agent-identities",
+        "capability-catalogue",
+        "input-output-contracts",
+        "lifecycle-status",
+        "agent-versioning"
+      ],
+      "phase": 2,
+      "depends_on": [
+        "team-structure",
+        "governance"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "agent-orchestration",
+      "number": 5,
+      "title": "Agent Orchestration",
+      "domain": "agent-platform",
+      "purpose": "Specify safe coordination, handoffs, routing, context exchange, and agent-to-agent boundaries.",
+      "subtopics": [
+        "coordinator-patterns",
+        "task-routing",
+        "handoff-contracts",
+        "context-exchange",
+        "conflict-resolution"
+      ],
+      "phase": 2,
+      "depends_on": [
+        "system-architecture",
+        "ai-agent-registry",
+        "security-permissions"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "workflow-engine",
+      "number": 6,
+      "title": "Workflow Engine",
+      "domain": "automation",
+      "purpose": "Specify versioned workflows, triggers, steps, approvals, retries, and terminal outcomes.",
+      "subtopics": [
+        "workflow-definitions",
+        "trigger-catalogue",
+        "step-contracts",
+        "approval-gates",
+        "retry-and-idempotency",
+        "failure-recovery"
+      ],
+      "phase": 2,
+      "depends_on": [
+        "system-architecture",
+        "governance",
+        "security-permissions"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "task-management",
+      "number": 7,
+      "title": "Task Management",
+      "domain": "automation",
+      "purpose": "Define task intake, prioritization, queues, assignment, scheduling, and completion evidence.",
+      "subtopics": [
+        "task-intake",
+        "priority-and-routing",
+        "queues",
+        "scheduling",
+        "assignment",
+        "completion-records"
+      ],
+      "phase": 2,
+      "depends_on": [
+        "team-structure",
+        "workflow-engine"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "governance",
+      "number": 8,
+      "title": "Governance",
+      "domain": "control",
+      "purpose": "Record human authority, policy precedence, approval rules, delegation, and change control.",
+      "subtopics": [
+        "owner-authority",
+        "policy-precedence",
+        "approval-policy",
+        "delegation-register",
+        "change-control"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "platform-vision"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "security-permissions",
+      "number": 9,
+      "title": "Security & Permissions",
+      "domain": "control",
+      "purpose": "Define identity, least privilege, secret handling, data classification, and security review boundaries.",
+      "subtopics": [
+        "identity-and-access",
+        "role-based-access",
+        "least-privilege",
+        "secret-management",
+        "data-classification",
+        "threat-model"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "governance",
+        "system-architecture"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "github-operations",
+      "number": 10,
+      "title": "GitHub Operations",
+      "domain": "engineering",
+      "purpose": "Specify repository discovery, branch strategy, pull-request lifecycle, and repository evidence.",
+      "subtopics": [
+        "repository-catalogue",
+        "branch-policy",
+        "pull-request-lifecycle",
+        "issue-management",
+        "cross-repository-boundaries"
+      ],
+      "phase": 3,
+      "depends_on": [
+        "governance",
+        "security-permissions"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "developer-operations",
+      "number": 11,
+      "title": "Developer Operations",
+      "domain": "engineering",
+      "purpose": "Define code review, CI checks, testing strategy, dependency controls, and release readiness.",
+      "subtopics": [
+        "code-review",
+        "continuous-integration",
+        "test-strategy",
+        "dependency-management",
+        "release-readiness"
+      ],
+      "phase": 3,
+      "depends_on": [
+        "system-architecture",
+        "github-operations",
+        "security-permissions"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "service-catalogue",
+      "number": 12,
+      "title": "Service Catalogue",
+      "domain": "catalogue",
+      "purpose": "Describe services, software components, ownership, lifecycle, and verified relationships.",
+      "subtopics": [
+        "component-entities",
+        "service-ownership",
+        "catalogue-metadata",
+        "dependency-graph",
+        "lifecycle-and-health"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "system-architecture",
+        "team-structure"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "knowledge-memory",
+      "number": 13,
+      "title": "Knowledge & Memory",
+      "domain": "knowledge",
+      "purpose": "Define documentation, shared knowledge, agent memory boundaries, provenance, and retention.",
+      "subtopics": [
+        "documentation-hub",
+        "knowledge-sources",
+        "memory-model",
+        "provenance",
+        "retention-and-correction"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "governance",
+        "security-permissions"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "data-management",
+      "number": 14,
+      "title": "Data Management",
+      "domain": "knowledge",
+      "purpose": "Define data registries, schemas, quality controls, lineage, and synchronization boundaries.",
+      "subtopics": [
+        "data-registry",
+        "schema-governance",
+        "data-validation",
+        "lineage-and-provenance",
+        "synchronization"
+      ],
+      "phase": 1,
+      "depends_on": [
+        "system-architecture",
+        "security-permissions"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "dashboard-control-centre",
+      "number": 15,
+      "title": "Dashboard & Control Centre",
+      "domain": "operations",
+      "purpose": "Specify the owner-facing view for platform status, navigation, approvals, and operational controls.",
+      "subtopics": [
+        "platform-overview",
+        "agent-and-workflow-views",
+        "approval-inbox",
+        "repository-health",
+        "control-interactions"
+      ],
+      "phase": 4,
+      "depends_on": [
+        "ai-agent-registry",
+        "workflow-engine",
+        "service-catalogue",
+        "governance"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "monitoring-audit",
+      "number": 16,
+      "title": "Monitoring & Audit",
+      "domain": "operations",
+      "purpose": "Define event records, logs, audit trails, incidents, evidence retention, and operational visibility.",
+      "subtopics": [
+        "event-logging",
+        "audit-trail",
+        "incident-management",
+        "evidence-records",
+        "retention-and-access"
+      ],
+      "phase": 4,
+      "depends_on": [
+        "workflow-engine",
+        "github-operations",
+        "security-permissions",
+        "data-management"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "quality-evaluation",
+      "number": 17,
+      "title": "Quality & Evaluation",
+      "domain": "quality",
+      "purpose": "Define deterministic validation, agent evaluation, acceptance criteria, and quality reporting.",
+      "subtopics": [
+        "schema-validation",
+        "automated-tests",
+        "agent-evaluation",
+        "acceptance-criteria",
+        "quality-scorecards"
+      ],
+      "phase": 3,
+      "depends_on": [
+        "ai-agent-registry",
+        "developer-operations",
+        "data-management"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "crm",
+      "number": 18,
+      "title": "CRM",
+      "domain": "business",
+      "purpose": "Plan customer, contact, relationship, service, and consent-aware business workflows.",
+      "subtopics": [
+        "customer-records",
+        "contact-management",
+        "relationship-history",
+        "sales-and-service-workflows",
+        "consent-and-access"
+      ],
+      "phase": 5,
+      "depends_on": [
+        "workflow-engine",
+        "data-management",
+        "security-permissions",
+        "dashboard-control-centre"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "erp-epm",
+      "number": 19,
+      "title": "ERP / EPM",
+      "domain": "business",
+      "purpose": "Plan governed business resource, finance, operations, planning, and performance modules.",
+      "subtopics": [
+        "business-resource-model",
+        "finance-and-accounting-boundaries",
+        "operations-planning",
+        "performance-management",
+        "reporting-and-controls"
+      ],
+      "phase": 5,
+      "depends_on": [
+        "workflow-engine",
+        "data-management",
+        "security-permissions",
+        "quality-evaluation"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "trtt-integrations",
+      "number": 20,
+      "title": "TRTT Integrations",
+      "domain": "ecosystem",
+      "purpose": "Plan separately authorized integrations for TRTT Voyage publishing, PRAN, Telegram, and news workflows.",
+      "subtopics": [
+        "trtt-voyage-publishing",
+        "pran-edition",
+        "telegram-bot-and-mini-app",
+        "news-and-content-pipeline",
+        "integration-contracts",
+        "external-approval-gates"
+      ],
+      "phase": 5,
+      "depends_on": [
+        "workflow-engine",
+        "security-permissions",
+        "knowledge-memory",
+        "monitoring-audit"
+      ],
+      "status": "planned"
+    }
+  ]
+}
