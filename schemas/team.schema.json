@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trttvoyage.com/schemas/team.schema.json",
+  "title": "TRTT AI Team Registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "owner",
+    "coordinator",
+    "policy",
+    "teams"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "status": {
+      "const": "planning-catalogue"
+    },
+    "owner": {
+      "const": "ABU TAHER"
+    },
+    "coordinator": {
+      "const": "DIAMOND KING ASSISTANT"
+    },
+    "policy": {
+      "type": "string",
+      "minLength": 20
+    },
+    "teams": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "name",
+          "purpose",
+          "lead_agent_id",
+          "supporting_agent_ids",
+          "topic_ids",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 2
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 10
+          },
+          "lead_agent_id": {
+            "type": "string"
+          },
+          "supporting_agent_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "topic_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "status": {
+            "const": "planned"
+          }
+        }
+      }
+    }
+  }
+}

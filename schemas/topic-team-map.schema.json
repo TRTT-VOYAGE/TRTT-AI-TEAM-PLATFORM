@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trttvoyage.com/schemas/topic-team-map.schema.json",
+  "title": "TRTT AI Topic-to-Team Map",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "owner",
+    "coordinator",
+    "source_registry",
+    "team_registry",
+    "policy",
+    "assignments"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "status": {
+      "const": "planning-map"
+    },
+    "owner": {
+      "const": "ABU TAHER"
+    },
+    "coordinator": {
+      "const": "DIAMOND KING ASSISTANT"
+    },
+    "source_registry": {
+      "const": "registry/topics.json"
+    },
+    "team_registry": {
+      "const": "registry/teams.json"
+    },
+    "policy": {
+      "type": "string",
+      "minLength": 20
+    },
+    "assignments": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "topic_id",
+          "primary_team",
+          "supporting_teams",
+          "status"
+        ],
+        "properties": {
+          "topic_id": {
+            "type": "string"
+          },
+          "primary_team": {
+            "type": "string"
+          },
+          "supporting_teams": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "const": "planned"
+          }
+        }
+      }
+    }
+  }
+}

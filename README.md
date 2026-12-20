@@ -99,3 +99,13 @@ See [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), and the gove
 **TRTT VOYAGE**  
 **RISE FROM ASHES | BUILD THE REAL OS-AI**  
 Truth First. Evidence Always.
+
+## Six-team operating model
+
+The 20 canonical topics are assigned to six responsibility teams: Platform, Governance, Discovery (Spider Web), Quality / Audit, Workflow, and GitHub Operations (GitOps). DIAMOND KING ASSISTANT coordinates; ABU TAHER remains Human Owner. These are planning assignments only—agent runtime and workflow execution are **NOT IMPLEMENTED**.
+
+- [Six-Team Operating Model](docs/architecture/SIX-TEAM-OPERATING-MODEL.md)
+- [Team Registry](registry/teams.json)
+- [Topic-to-Team Map](registry/topic-team-map.json)
+- [Team Registry Schema](schemas/team.schema.json)
+- [Topic-to-Team Map Schema](schemas/topic-team-map.schema.json)
