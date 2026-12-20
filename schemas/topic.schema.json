@@ -1,0 +1,99 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trttvoyage.com/schemas/topic.schema.json",
+  "title": "TRTT AI Team Platform Main Topic Catalogue",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "status",
+    "owner",
+    "coordinator",
+    "policy",
+    "topics"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "status": {
+      "const": "planning-catalogue"
+    },
+    "owner": {
+      "const": "ABU TAHER"
+    },
+    "coordinator": {
+      "const": "DIAMOND KING ASSISTANT"
+    },
+    "policy": {
+      "type": "string",
+      "minLength": 20
+    },
+    "topics": {
+      "type": "array",
+      "minItems": 20,
+      "maxItems": 20,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "number",
+          "title",
+          "domain",
+          "purpose",
+          "subtopics",
+          "phase",
+          "depends_on",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "number": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          },
+          "title": {
+            "type": "string",
+            "minLength": 2
+          },
+          "domain": {
+            "type": "string",
+            "minLength": 2
+          },
+          "purpose": {
+            "type": "string",
+            "minLength": 10
+          },
+          "subtopics": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "phase": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "depends_on": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "uniqueItems": true
+          },
+          "status": {
+            "const": "planned"
+          }
+        }
+      }
+    }
+  }
+}
