@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://trttvoyage.com/schemas/agent.schema.json",
+  "title": "TRTT AI Agent Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "name", "purpose", "owner", "status", "capabilities", "permissions"],
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,62}$"},
+    "name": {"type": "string", "minLength": 2},
+    "purpose": {"type": "string", "minLength": 10},
+    "owner": {"type": "string", "minLength": 2},
+    "status": {"enum": ["proposed", "reviewed", "enabled", "suspended", "retired"]},
+    "capabilities": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "permissions": {"type": "array", "items": {"enum": ["read", "propose"]}, "uniqueItems": true},
+    "repository": {"type": "string"},
+    "notes": {"type": "string"}
+  }
+}
