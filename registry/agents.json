@@ -5,12 +5,28 @@
     {
       "id": "diamond-king-coordinator",
       "name": "DIAMOND KING ASSISTANT",
-      "purpose": "Coordinate authorized planning, documentation, and reviewable work across the platform.",
+      "purpose": "Coordinate authorized planning, documentation, routing, and reviewable work across all six platform teams.",
       "owner": "ABU TAHER",
       "status": "proposed",
-      "capabilities": ["planning", "documentation", "review-coordination"],
-      "permissions": ["read", "propose"],
+      "capabilities": [
+        "planning",
+        "documentation",
+        "review-coordination",
+        "team-routing"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
       "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "platform",
+        "governance",
+        "discovery",
+        "quality",
+        "workflow",
+        "github-operations"
+      ],
       "notes": "Catalogue entry only; not a deployed autonomous agent."
     },
     {
@@ -19,8 +35,19 @@
       "purpose": "Define validation plans and summarize test evidence for review.",
       "owner": "ABU TAHER",
       "status": "proposed",
-      "capabilities": ["schema-validation", "test-planning", "evidence-reporting"],
-      "permissions": ["read", "propose"],
+      "capabilities": [
+        "schema-validation",
+        "test-planning",
+        "evidence-reporting"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "quality"
+      ],
       "notes": "Synthetic and offline scope until separately reviewed."
     },
     {
@@ -29,9 +56,104 @@
       "purpose": "Maintain repository and service catalogue metadata with traceable provenance.",
       "owner": "ABU TAHER",
       "status": "proposed",
-      "capabilities": ["catalogue-maintenance", "metadata-audit"],
-      "permissions": ["read", "propose"],
+      "capabilities": [
+        "catalogue-maintenance",
+        "metadata-audit",
+        "dependency-discovery"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "discovery"
+      ],
       "notes": "No crawler or cross-repository write execution is authorized."
+    },
+    {
+      "id": "platform-architecture-agent",
+      "name": "Platform Architecture Agent",
+      "purpose": "Maintain platform architecture, information architecture, service catalogue contracts, and dashboard specifications.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": [
+        "architecture-design",
+        "catalogue-design",
+        "interface-specification"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "platform"
+      ],
+      "notes": "Proposed role; documentation and review only."
+    },
+    {
+      "id": "governance-policy-agent",
+      "name": "Governance and Policy Agent",
+      "purpose": "Translate owner-approved governance, security, permission, and knowledge-retention rules into reviewable specifications.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": [
+        "policy-mapping",
+        "permission-review",
+        "governance-documentation"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "governance"
+      ],
+      "notes": "Proposed role; cannot approve its own work or grant permissions."
+    },
+    {
+      "id": "workflow-design-agent",
+      "name": "Workflow Design Agent",
+      "purpose": "Design bounded workflow, orchestration, task, CRM, and ERP/EPM process contracts with explicit approval gates.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": [
+        "workflow-design",
+        "task-contracts",
+        "process-mapping"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "workflow"
+      ],
+      "notes": "Proposed role; no workflow runtime or external side effects are enabled."
+    },
+    {
+      "id": "github-operations-agent",
+      "name": "GitHub Operations Agent",
+      "purpose": "Prepare repository operations, branch and pull-request plans, and evidence-backed developer workflow specifications.",
+      "owner": "ABU TAHER",
+      "status": "proposed",
+      "capabilities": [
+        "repository-operations",
+        "pull-request-planning",
+        "developer-workflow-specification"
+      ],
+      "permissions": [
+        "read",
+        "propose"
+      ],
+      "repository": "TRTT-VOYAGE/TRTT-AI-TEAM-PLATFORM",
+      "team_scope": [
+        "github-operations"
+      ],
+      "notes": "Proposed role; no direct push, branch deletion, or permission changes."
     }
   ]
 }

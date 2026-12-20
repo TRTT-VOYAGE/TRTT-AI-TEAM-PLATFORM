@@ -1,0 +1,109 @@
+{
+  "schema_version": "1.0.0",
+  "status": "planning-catalogue",
+  "owner": "ABU TAHER",
+  "coordinator": "DIAMOND KING ASSISTANT",
+  "policy": "Six responsibility teams organize the fixed 20-topic catalogue. Team assignments are planning ownership, not deployed agents, permissions, or runtime connections.",
+  "teams": [
+    {
+      "id": "platform",
+      "name": "Platform Team",
+      "purpose": "Own platform vision, system architecture, service catalogue, and owner-facing control-centre specifications.",
+      "lead_agent_id": "platform-architecture-agent",
+      "supporting_agent_ids": [
+        "diamond-king-coordinator",
+        "discovery-catalog-agent"
+      ],
+      "topic_ids": [
+        "platform-vision",
+        "system-architecture",
+        "service-catalogue",
+        "dashboard-control-centre"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "governance",
+      "name": "Governance Team",
+      "purpose": "Own team structure, authority, policy precedence, security, permissions, and knowledge/memory governance.",
+      "lead_agent_id": "governance-policy-agent",
+      "supporting_agent_ids": [
+        "diamond-king-coordinator",
+        "quality-evidence-agent"
+      ],
+      "topic_ids": [
+        "team-structure",
+        "governance",
+        "security-permissions",
+        "knowledge-memory"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "discovery",
+      "name": "Discovery Team (Spider Web)",
+      "purpose": "Own agent and repository discovery, catalogue metadata, data lineage, and dependency mapping.",
+      "lead_agent_id": "discovery-catalog-agent",
+      "supporting_agent_ids": [
+        "diamond-king-coordinator",
+        "platform-architecture-agent"
+      ],
+      "topic_ids": [
+        "ai-agent-registry",
+        "data-management",
+        "trtt-integrations"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "quality",
+      "name": "Quality / Audit Team",
+      "purpose": "Own validation strategy, evaluation criteria, monitoring evidence, auditability, and acceptance records.",
+      "lead_agent_id": "quality-evidence-agent",
+      "supporting_agent_ids": [
+        "diamond-king-coordinator",
+        "github-operations-agent"
+      ],
+      "topic_ids": [
+        "quality-evaluation",
+        "monitoring-audit"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "workflow",
+      "name": "Workflow Team",
+      "purpose": "Own agent handoffs, workflow definitions, task lifecycle, and governed business-process specifications.",
+      "lead_agent_id": "workflow-design-agent",
+      "supporting_agent_ids": [
+        "diamond-king-coordinator",
+        "governance-policy-agent",
+        "quality-evidence-agent"
+      ],
+      "topic_ids": [
+        "agent-orchestration",
+        "workflow-engine",
+        "task-management",
+        "crm",
+        "erp-epm"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": "github-operations",
+      "name": "GitHub Operations Team (GitOps)",
+      "purpose": "Own repository lifecycle, branch and PR conventions, developer operations, and cross-repository delivery controls.",
+      "lead_agent_id": "github-operations-agent",
+      "supporting_agent_ids": [
+        "diamond-king-coordinator",
+        "quality-evidence-agent",
+        "governance-policy-agent"
+      ],
+      "topic_ids": [
+        "github-operations",
+        "developer-operations"
+      ],
+      "status": "planned"
+    }
+  ]
+}

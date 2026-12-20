@@ -1,0 +1,204 @@
+{
+  "schema_version": "1.0.0",
+  "status": "planning-map",
+  "owner": "ABU TAHER",
+  "coordinator": "DIAMOND KING ASSISTANT",
+  "source_registry": "registry/topics.json",
+  "team_registry": "registry/teams.json",
+  "policy": "Every canonical topic has exactly one primary team and may have supporting teams. Assignments do not grant permissions or imply implementation.",
+  "assignments": [
+    {
+      "topic_id": "platform-vision",
+      "primary_team": "platform",
+      "supporting_teams": [
+        "governance",
+        "discovery"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "system-architecture",
+      "primary_team": "platform",
+      "supporting_teams": [
+        "discovery",
+        "governance",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "team-structure",
+      "primary_team": "governance",
+      "supporting_teams": [
+        "platform",
+        "github-operations"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "ai-agent-registry",
+      "primary_team": "discovery",
+      "supporting_teams": [
+        "platform",
+        "governance",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "agent-orchestration",
+      "primary_team": "workflow",
+      "supporting_teams": [
+        "platform",
+        "governance",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "workflow-engine",
+      "primary_team": "workflow",
+      "supporting_teams": [
+        "platform",
+        "governance",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "task-management",
+      "primary_team": "workflow",
+      "supporting_teams": [
+        "github-operations",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "governance",
+      "primary_team": "governance",
+      "supporting_teams": [
+        "github-operations",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "security-permissions",
+      "primary_team": "governance",
+      "supporting_teams": [
+        "platform",
+        "github-operations",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "github-operations",
+      "primary_team": "github-operations",
+      "supporting_teams": [
+        "governance",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "developer-operations",
+      "primary_team": "github-operations",
+      "supporting_teams": [
+        "quality",
+        "governance"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "service-catalogue",
+      "primary_team": "platform",
+      "supporting_teams": [
+        "discovery",
+        "github-operations"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "knowledge-memory",
+      "primary_team": "governance",
+      "supporting_teams": [
+        "discovery",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "data-management",
+      "primary_team": "discovery",
+      "supporting_teams": [
+        "governance",
+        "quality",
+        "platform"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "dashboard-control-centre",
+      "primary_team": "platform",
+      "supporting_teams": [
+        "discovery",
+        "quality",
+        "workflow"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "monitoring-audit",
+      "primary_team": "quality",
+      "supporting_teams": [
+        "github-operations",
+        "governance",
+        "discovery"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "quality-evaluation",
+      "primary_team": "quality",
+      "supporting_teams": [
+        "github-operations",
+        "workflow",
+        "platform"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "crm",
+      "primary_team": "workflow",
+      "supporting_teams": [
+        "governance",
+        "discovery",
+        "platform"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "erp-epm",
+      "primary_team": "workflow",
+      "supporting_teams": [
+        "governance",
+        "discovery",
+        "quality"
+      ],
+      "status": "planned"
+    },
+    {
+      "topic_id": "trtt-integrations",
+      "primary_team": "discovery",
+      "supporting_teams": [
+        "workflow",
+        "governance",
+        "quality",
+        "github-operations"
+      ],
+      "status": "planned"
+    }
+  ]
+}
