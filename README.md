@@ -33,6 +33,15 @@ This repository is a specification and starter implementation. It is **not** a d
 | Workflow Catalogue | Trigger-to-outcome specifications and approval gates |
 | Governance | Authority, permissions, risk boundaries |
 | Quality | Schema validation, tests, and evidence records |
+| 20-Topic Architecture | Fixed main-topic taxonomy, subtopics, delivery phases, and dependency map |
+
+## 20-topic information architecture
+
+The platform uses exactly 20 Main Topics. Further expansion is organized as subtopics and modules beneath these topics—not as additional Main Topics.
+
+- [20-Topic Platform Roadmap](docs/architecture/20-TOPIC-PLATFORM-ROADMAP.md)
+- [Machine-readable Topic Registry](registry/topics.json)
+- [Topic JSON Schema](schemas/topic.schema.json)
 
 ## Repository layout
 
@@ -57,19 +66,21 @@ Validate registry JSON:
 python -m json.tool registry/agents.json
 python -m json.tool registry/repositories.json
 python -m json.tool registry/workflows.json
+python -m json.tool registry/topics.json
 ```
 
 ## Current status
 
 - Architecture and governance: initial blueprint.
 - Registries: illustrative starter records only; not proof of running agents or integrations.
+- 20-topic taxonomy: planning catalogue; all topics are **PLANNED**, not implemented modules.
 - Validation: offline tests are intended to validate structural invariants only.
 - Runtime, deployment, external integrations, and production automation: **NOT IMPLEMENTED**.
 
 ## Contribution path
 
 1. Propose one focused change.
-2. Identify affected agent, repository, workflow, and schema records.
+2. Identify affected agent, repository, workflow, topic, and schema records.
 3. Include tests and evidence appropriate to the change.
 4. Open a pull request against `main`.
 5. Preserve required GitHub checks and human review rules.
